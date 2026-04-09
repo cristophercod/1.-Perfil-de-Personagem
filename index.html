@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leon S. Kennedy - Perfil</title>
+
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+      font-family: 'Courier New', monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      border: 2px solid #8b0000;
+      border-radius: 8px;
+      max-width: 600px;
+      width: 100%;
+      padding: 30px;
+      text-align: center;
+    }
+
+    
+    .nome {
+      font-size: 24px;
+      color: #cc0000;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 4px;
+    }
+
+    .subtitulo {
+      font-size: 12px;
+      color: #777;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    
+    .foto {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      border: 3px solid #cc0000;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+   
+    .descricao {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #bbbbbb;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    
+    hr {
+      border: none;
+      border-top: 1px solid #8b0000;
+      margin-bottom: 20px;
+    }
+
+   
+    .habilidades-titulo {
+      font-size: 13px;
+      color: #cc0000;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      text-align: left;
+    }
+
+    .habilidades-lista {
+      list-style: none;
+      text-align: left;
+    }
+
+    .habilidades-lista li {
+      font-size: 14px;
+      color: #cccccc;
+      padding: 6px 0;
+      border-bottom: 1px solid #2a2a2a;
+    }
+
+    .habilidades-lista li::before {
+      content: "▶ ";
+      color: #cc0000;
+    }
+
+    
+    .rodape {
+      margin-top: 24px;
+      font-size: 11px;
+      color: #444;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <h1 class="nome">Leon S. Kennedy</h1>
+    <p class="subtitulo">Agente Especial do Governo dos EUA</p>
+
+    <!-- Imagem via URL pública -->
+    <img
+      class="foto"
+      src=https://wallpapers.com/images/high/leon-resident-evil-2-ncgg35vt4cd6rrp5.webp
+      alt="Leon S. Kennedy"
+      onerror="this.src='https://placehold.co/160x160/1a1a1a/cc0000?text=LEON'"
+    >
+
+    <p class="descricao">
+      Leon S. Kennedy sobreviveu ao incidente de Raccoon City em 1998 como policial novato.
+      Recrutado pelo governo americano, tornou-se um dos agentes mais eficientes no combate
+      a ameaças bioterroristas. Frio sob pressão, leal e determinado.
+    </p>
+
+    <hr>
+
+    <p class="habilidades-titulo">Habilidades</p>
+    <ul class="habilidades-lista">
+      <li>Combate corpo a corpo</li>
+      <li>Precisão com armas de fogo</li>
+      <li>Resistência física elevada</li>
+      <li>Sobrevivência em zonas de crise</li>
+      <li>Liderança sob pressão</li>
+      <li>Combate a mutantes e zumbis</li>
+    </ul>
+
+    <p class="rodape">— RESIDENT EVIL UNIVERSE —</p>
+
+  </div>
+
+</body>
+</html>
